@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "positive_threshold": 4.0,
+  "candidate_pool_size": 100,
+  "n_negatives": 99,
+  "split_a": {
+    "min_interactions": 20,
+    "query_size": 10,
+    "users": 574,
+    "train_interactions": 75209,
+    "query_interactions": 5740,
+    "query_positives": 3287
+  },
+  "split_b": {
+    "train_ratio": 0.8,
+    "val_ratio": 0.1,
+    "min_eval_items": 4,
+    "train_users": 488,
+    "val_users_total": 61,
+    "val_users_evaluated": 61,
+    "test_users_total": 61,
+    "test_users_evaluated": 61,
+    "train_interactions": 68119,
+    "val_query_interactions": 2819,
+    "test_query_interactions": 3925
+  }
+}

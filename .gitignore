@@ -9,6 +9,31 @@ __pycache__/
 venv/
 .venv/
 
-# Raw / archived data
+# Raw / archived data (large; not redistributed)
 data/Archived_Data/
+data/raw/ml-latest-small/*.csv
+data/raw/ml-latest-small/tags.csv
+data/raw/*.zip
+# Allow the README so download instructions are reproducible
+!data/raw/ml-latest-small/README.txt
+
+# Processed CSVs (derived; reproducible via scripts)
+data/processed/
 *.csv
+
+# Embeddings (large binary; reproducible via scripts)
+*.npy
+
+# Model artifacts
+artifacts/
+*.pt
+*.pth
+
+# Secrets
+.env
+*.key
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
